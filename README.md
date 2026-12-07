@@ -11,5 +11,3 @@ I build internal platforms and tools that solve real IT problems, from infrastru
 
 🛠️ Stack
 <img src="https://skillicons.dev/icons?i=ts,react,nodejs,go,postgres,prisma,flutter,docker,git,githubactions" /> <p align="center"><i>Currently exploring AI-powered IT support & automation 🤖</i></p>
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/patricio-rodriguez-dev)
