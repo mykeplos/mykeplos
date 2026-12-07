@@ -1,16 +1,1 @@
-<h2 align="center">Hi, I'm Patricio 👋</h2> <p align="center"><b>Software Developer · IT Operations · Automation</b><br/>Chile 🇨🇱</p> <p align="center"> <a href="https://www.linkedin.com/in/patricio-rodriguez-dev"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a> </p>
-
-I build internal platforms and tools that solve real IT problems, from infrastructure to code.
-
-🚀 Projects
-
-🛡️ Sentinel Center — IT helpdesk & asset platform · TypeScript React PostgreSQL
-
-🏡 Alto Captren — Cabin rental website · Astro TypeScript
-
-🧱 Constructora — Construction management system · Go Docker
-
-🧠 PsicoApp — Mobile psychology app · Flutter
-
-🛠️ Stack
-<img src="https://skillicons.dev/icons?i=ts,react,nodejs,go,postgres,prisma,flutter,docker,git,githubactions" /> <p align="center"><i>Currently exploring AI-powered IT support & automation 🤖</i></p>
+<h2 align="center">Hi, I'm Patricio 👋</h2> <p align="center"><b>Software Developer · IT Operations · Automation</b><br/>Based in Chile</p> <p align="center"> <a href="https://www.linkedin.com/in/patricio-rodriguez-dev"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a> </p> <p align="center">I build internal platforms and tools that solve real IT problems, from infrastructure to code.</p> <h3>🚀 Projects</h3> <table> <tr> <td>🛡️ <b>Sentinel Center</b></td> <td>IT helpdesk &amp; asset platform</td> <td> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/> <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/> </td> </tr> <tr> <td>🏡 <a href="https://mykeplos.github.io/alto-captren/"><b>Alto Captren</b></a></td> <td>Cabin rental website</td> <td> <img src="https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white"/> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/> </td> </tr> <tr> <td>🧱 <b>Constructora</b></td> <td>Construction management system</td> <td> <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white"/> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/> </td> </tr> <tr> <td>🧠 <b>PsicoApp</b></td> <td>Mobile psychology app</td> <td> <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white"/> </td> </tr> </table> <h3>🛠️ Stack</h3> <p> <img src="https://skillicons.dev/icons?i=ts,react,nodejs,go,postgres,prisma,flutter,docker,git,githubactions" alt="Stack"/> </p> <p align="center"><i>Currently exploring AI-powered IT support &amp; automation 🤖</i></p>
