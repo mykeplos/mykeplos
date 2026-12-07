@@ -12,7 +12,9 @@ IT management platform that brings tickets, inventory, security and sites into o
 ### 🧠 Psico App.
 Study companion app for psychology students: courses, quizzes, spaced-repetition flashcards, notes, grades, schedule and wellbeing tracking. Web prototype in daily use; Flutter version in progress.
 
-### Cabañas Alto Captren - GO
+### Cabañas Alto Captren - TS
+
+### Constructora - GO
 
 ### 🛠️ Stack.
 <img src="https://skillicons.dev/icons?i=ts,react,nodejs,express,postgres,git,vscode" />
