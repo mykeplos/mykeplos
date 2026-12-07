@@ -5,8 +5,11 @@ I build internal platforms and tools that solve real IT problems, from infrastru
 🚀 Projects
 
 🛡️ Sentinel Center — IT helpdesk & asset platform · TypeScript React PostgreSQL
+
 🏡 Alto Captren — Cabin rental website · Astro TypeScript
+
 🧱 Constructora — Construction management system · Go Docker
+
 🧠 PsicoApp — Mobile psychology app · Flutter
 
 🛠️ Stack
