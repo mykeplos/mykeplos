@@ -9,9 +9,9 @@ I build internal web platforms with **TypeScript, React, Node.js and PostgreSQL*
 
 ### 🧠 Psico App - FLUTTER.
 
-### Cabañas Alto Captren - TS.
+### 🏠 Cabañas Alto Captren - TS.
 
-### Constructora - GO.
+### 🧱 Constructora - GO.
 
 ### 🛠️ Stack.
 <img src="https://skillicons.dev/icons?i=ts,react,nodejs,express,postgres,git,vscode" />
