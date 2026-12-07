@@ -5,16 +5,15 @@
 
 I build internal web platforms with **TypeScript, React, Node.js and PostgreSQL**, and I work daily with Microsoft 365, networking and IT operations.
 
-### 🛡️ SENTINEL CENTER - TS
+### 🛡️ SENTINEL CENTER - TS.
 IT management platform that brings tickets, inventory, security and sites into one place.
 `Tickets` `Inventory` `Security Center` `Atlas` — *UI redesign in progress*
 
-### 🧠 Psico App.
-Study companion app for psychology students: courses, quizzes, spaced-repetition flashcards, notes, grades, schedule and wellbeing tracking. Web prototype in daily use; Flutter version in progress.
+### 🧠 Psico App - FLUTTER.
 
-### Cabañas Alto Captren - TS
+### Cabañas Alto Captren - TS.
 
-### Constructora - GO
+### Constructora - GO.
 
 ### 🛠️ Stack.
 <img src="https://skillicons.dev/icons?i=ts,react,nodejs,express,postgres,git,vscode" />
