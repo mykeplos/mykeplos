@@ -1,7 +1,7 @@
 Hi, I'm Pato 👋
 
 Software Developer · IT Operations · Automation
-Based in Chile 🇨🇱
+Based in Chile
 
 LinkedIn
 
